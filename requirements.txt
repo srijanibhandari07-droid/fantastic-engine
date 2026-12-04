@@ -1,0 +1,5 @@
+pip install dotenv
+pip install langchain
+pip install langchain_groq
+pip install langsmith
+pip install langgraph

@@ -1,0 +1,6 @@
+,symbol,company_name,current_price,market_cap,current_price_ratio,high_low,pe_ratio,book_value,dividend_yield,roce,roe,face_value,quarterly_sales,quarterly_operating_profit,quarterly_net_profit,quarterly_eps,annual_sales,annual_operating_profit,annual_net_profit,annual_eps,equity_capital,reserves,total_liabilities,total_assets
+0,RELIANCE,Reliance Industries Ltd,1886291.0,"18,86,291","1,394","1,612",47.4,413,0.39,7.57,6.61,10.0,"125,849","14,899","8,373",6.19,"496,788","57,565","47,646",35.21,"13,532","544,964","1,068,648","1,068,648"
+1,TCS,Tata Consultancy Services Ltd,954234.0,"9,54,234","2,637","3,710",19.5,235,2.27,78.4,65.0,1.00,"49,275","13,516","10,659",29.13,"217,022","60,188","45,686",126.26,362,"84,667","144,621","144,621"
+2,INFY,Infosys Ltd,527241.0,"5,27,241","1,300","1,733",18.4,179,3.31,40.6,30.3,5.00,"32,389","7,872","6,210",14.80,"144,314","34,843","27,864",67.52,"2,077","90,481","133,517","133,517"
+3,HDFCBANK,HDFC Bank Ltd,1366198.0,"13,66,198",888,"1,020",18.7,350,1.24,7.35,14.3,1.00,,,"12,259",10.99,,,"73,066",47.60,"1,536","516,689","4,003,008","4,003,008"
+4,ICICIBANK,ICICI Bank Ltd,986915.0,"9,86,915","1,379","1,500",20.1,448,0.80,7.61,17.8,2.00,,,"8,312",11.91,,,"49,075",68.75,"1,405","235,589","1,871,515","1,871,515"

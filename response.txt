@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Infosys Limited (INFY) Collaborates With Anthropic",
+        "description": null,
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2cd6dd8c-dd1b-4c0d-a6d7-b1010c1d20cd"
+    },
+    {
+        "title": "Infosys Limited (INFY) Expands AI and Enterprise Partnerships",
+        "description": "Infosys Limited (NYSE:INFY) is one of the best emerging markets stocks to buy right now. On February 17, Infosys Limited (NYSE:INFY) entered into a strategic...",
+        "url": "https://finance.yahoo.com/news/infosys-limited-infy-expands-ai-165457596.html"
+    },
+    {
+        "title": "Nikesh Arora on AI job fears; Infy CEO on IT sector stress",
+        "description": "Happy Friday! During an interview with ET, Palo Alto CEO Nikesh Arora spoke about how fears of AI wiping out most jobs are exaggerated right now. This and more in today\u2019s ETtech Morning Dispatch.",
+        "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/nikesh-arora-on-ai-job-fears-infy-ceo-on-it-sector-stress/articleshow/128584927.cms"
+    }
+]
